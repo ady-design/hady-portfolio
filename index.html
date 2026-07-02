@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hadi Abo Bakr - Egyptian Iris Art Designer specializing in professional iris extraction, enhancement, and artistic designs.">
+    <title>Hadi Abo Bakr | Iris Art Designer</title>
+    <!-- Google Fonts: Poppins for headings, Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#hero" class="logo">H<span>A</span>B</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <!-- Animated halftone background — behind overlay and content -->
+            <div class="hero-halftone" aria-hidden="true">
+                <div class="halftone-layer-c"></div>
+            </div>
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content">
+                <h1 class="main-title" id="animated-name">HADI ABOBAKR</h1>
+                <p class="subtitle">Iris Art Designer</p>
+                <a href="#contact" class="cta-button">Contact Me</a>
+            </div>
+        </section>
+
+        <!-- 2. PROFILE + ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-content fade-in-scroll">
+                    <div class="profile-image-wrapper" id="profile-reveal-container">
+                        <svg width="300" height="300" viewBox="0 0 300 300" class="profile-reveal-svg">
+                            <defs>
+                                <mask id="reveal-mask">
+                                    <circle cx="150" cy="150" r="75" fill="none" stroke="white" stroke-width="150"
+                                        class="mask-circle" transform="rotate(-90 150 150)"></circle>
+                                </mask>
+                                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="5" result="blur" />
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                                </filter>
+                            </defs>
+                            <!-- Base placeholder/background -->
+                            <circle cx="150" cy="150" r="150" fill="var(--bg-secondary)"></circle>
+                            <!-- The image, masked to reveal radially -->
+                            <image href="images/profile.webp" x="10" y="0" width="300" height="300"
+                                mask="url(#reveal-mask)" preserveAspectRatio="xMidYMin slice" />
+                            <!-- The progress ring overlay -->
+                            <circle cx="150" cy="150" r="152" fill="none" stroke="var(--accent-color)" stroke-width="4"
+                                class="progress-ring" transform="rotate(-90 150 150)" filter="url(#glow)"></circle>
+                        </svg>
+                    </div>
+                    <div class="about-text">
+                        <h2 class="section-title">ABOUT ME</h2>
+                        <p class="premium-text">
+                            I'm Hadi Abobakr, a 28-year-old Egyptian graphic designer specialized in iris editing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EXPERIENCE SECTION -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-in-scroll">Experience</h2>
+                <div class="experience-single-container fade-in-scroll">
+                    <div class="experience-card-horizontal glass-card">
+                        <p class="premium-text text-center">
+                            3 years of specialized experience in iris editing and artistic iris design, collaborating
+                            with clients and studios across different countries.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PORTFOLIO SECTION -->
+        <section id="portfolio" class="portfolio-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-in-scroll">Portfolio</h2>
+
+                <!-- Category 1: Single Irises -->
+                <div class="portfolio-category">
+                    <h3 class="category-title fade-in-scroll">Single Irises</h3>
+
+                    <div class="iris-subcategories">
+                        <!-- Brown Irises -->
+                        <div class="subcategory">
+                            <h4 class="subcategory-title">Brown Irises</h4>
+                            <div class="iris-slider">
+                                <button class="iris-prev">&#10094;</button>
+                                <div class="iris-track">
+                                    <div class="iris-slide active">
+                                        <img src="images/brown1.webp" alt="Brown Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/brown2.webp" alt="Brown Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/brown3.webp" alt="Brown Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/brown4.webp" alt="Brown Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/brown5.webp" alt="Brown Iris">
+                                    </div>
+                                </div>
+                                <button class="iris-next">&#10095;</button>
+                            </div>
+                        </div>
+
+                        <!-- Hazel Irises -->
+                        <div class="subcategory">
+                            <h4 class="subcategory-title">Hazel Irises</h4>
+                            <div class="iris-slider">
+                                <button class="iris-prev">&#10094;</button>
+                                <div class="iris-track">
+                                    <div class="iris-slide active">
+                                        <img src="images/hazel1.webp" alt="Hazel Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hazel2.webp" alt="Hazel Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hazel3.webp" alt="Hazel Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hazel4.webp" alt="Hazel Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hazel5.webp" alt="Hazel Iris">
+                                    </div>
+                                </div>
+                                <button class="iris-next">&#10095;</button>
+                            </div>
+                        </div>
+
+                        <!-- Green Irises -->
+                        <div class="subcategory">
+                            <h4 class="subcategory-title">Green Irises</h4>
+                            <div class="iris-slider">
+                                <button class="iris-prev">&#10094;</button>
+                                <div class="iris-track">
+                                    <div class="iris-slide active">
+                                        <img src="images/green1.webp" alt="Green Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/green2.webp" alt="Green Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/green3.webp" alt="Green Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/green4.webp" alt="Green Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/green5.webp" alt="Green Iris">
+                                    </div>
+                                </div>
+                                <button class="iris-next">&#10095;</button>
+                            </div>
+                        </div>
+
+                        <!-- Blue Irises -->
+                        <div class="subcategory">
+                            <h4 class="subcategory-title">Blue Irises</h4>
+                            <div class="iris-slider">
+                                <button class="iris-prev">&#10094;</button>
+                                <div class="iris-track">
+                                    <div class="iris-slide active">
+                                        <img src="images/blue1.webp" alt="Blue Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/blue2.webp" alt="Blue Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/blue3.webp" alt="Blue Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/blue4.webp" alt="Blue Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/blue5.webp" alt="Blue Iris">
+                                    </div>
+                                </div>
+                                <button class="iris-next">&#10095;</button>
+                            </div>
+                        </div>
+
+                        <!-- Heterochromia -->
+                        <div class="subcategory">
+                            <h4 class="subcategory-title">Heterochromia</h4>
+                            <div class="iris-slider">
+                                <button class="iris-prev">&#10094;</button>
+                                <div class="iris-track">
+                                    <div class="iris-slide active">
+                                        <img src="images/hetero1.webp" alt="Heterochromia Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hetero2.webp" alt="Heterochromia Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hetero3.webp" alt="Heterochromia Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hetero4.webp" alt="Heterochromia Iris">
+                                    </div>
+                                    <div class="iris-slide">
+                                        <img src="images/hetero5.webp" alt="Heterochromia Iris">
+                                    </div>
+                                </div>
+                                <button class="iris-next">&#10095;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Artistic Iris Designs -->
+                    <div class="portfolio-category mt-large">
+                        <h3 class="category-title fade-in-scroll">Artistic Iris Designs</h3>
+                        <p class="category-description fade-in-scroll text-center">Collision · Infinity · Reflection
+                            ·
+                            Galaxy · Water Splash · Birds · Butterflies . Custom</p>
+
+                        <div class="artistic-carousel-container fade-in-scroll">
+                            <button class="carousel-btn prev-btn-art" aria-label="Previous Design">❮</button>
+                            <div class="carousel-track-wrapper">
+                                <div class="carousel-track" id="artistic-gallery">
+                                    <!-- JavaScript will generate 50+ placeholders here -->
+                                </div>
+                            </div>
+                            <button class="carousel-btn next-btn-art" aria-label="Next Design">❯</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. TRANSFORMATIONS SECTION -->
+        <section id="comparison" class="comparison-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-in-scroll">Transformations</h2>
+                <div class="artistic-carousel-container fade-in-scroll mt-large">
+                    <button class="carousel-btn prev-btn-trans" aria-label="Previous Transformation">❮</button>
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="transformations-track">
+                            <!-- 5 transformations injected by JS -->
+                        </div>
+                    </div>
+                    <button class="carousel-btn next-btn-trans" aria-label="Next Transformation">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PRICING SECTION -->
+        <section id="pricing" class="pricing-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-in-scroll">Pricing</h2>
+                <div class="pricing-card-wrapper fade-in-scroll">
+                    <div class="pricing-card glass-card luxury-glow">
+                        <div class="pricing-header">
+                            <h3>Complete Artistic Transformation</h3>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">$</span><span class="amount">5</span><span class="unit">/ Eye</span>
+                        </div>
+                        <div class="pricing-body">
+                            <p class="pricing-description">
+                                Includes iris editing and custom artistic designs, not just basic extraction and
+                                cleaning.
+                            </p>
+                            <ul class="pricing-features">
+                                <li>High-Resolution Delivery</li>
+                                <li>Ready-to-Print Artwork</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="pricing-cta">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. IMPORTANT NOTES SECTION -->
+        <section id="notes" class="notes-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-in-scroll">Important Notes</h2>
+                <div class="notes-container fade-in-scroll">
+                    <div class="glass-card premium-notes-card">
+                        <ul class="notes-list">
+                            <li>Delivery is typically completed within 24 hours after receiving the images.</li>
+                            <li>The price is reduced to $4 per eye when the total monthly volume exceeds 200 eyes.</li>
+                            <li>Payments are made weekly via PayPal.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center fade-in-scroll">Contact</h2>
+                <p class="contact-subtitle text-center fade-in-scroll">Reach out directly to begin your bespoke iris
+                    artwork.</p>
+                <div class="contact-grid fade-in-scroll">
+                    <a href="mailto:hadyabobakr00@gmail.com" class="contact-link glass-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </div>
+                        <span class="contact-text">Email</span>
+                    </a>
+
+                    <a href="https://t.me/hadiab25" class="contact-link glass-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="m22 2-7 20-4-9-9-4Z" />
+                                <path d="M22 2 11 13" />
+                            </svg>
+                        </div>
+                        <span class="contact-text">Telegram</span>
+                    </a>
+
+                    <a href="https://wa.me/201030336140" class="contact-link glass-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <span class="contact-text">WhatsApp</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1BG1pW5gp5/" class="contact-link glass-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </div>
+                        <span class="contact-text">Facebook</span>
+                    </a>
+
+                    <a href="https://instagram.com/hady.a.bakr" class="contact-link glass-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
+                        </div>
+                        <span class="contact-text">Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 HADI ABO BAKR</p>
+            <a href="#hero" class="back-to-top" aria-label="Back to Top">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m18 15-6-6-6 6" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
